@@ -1,0 +1,6 @@
+{
+  "name": "MediExpress",
+  "description": "Plataforma de telemedicina, consultas a domicilio, envío de medicinas y recetas para médicos, pacientes, farmacias y repartidores en Quito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
